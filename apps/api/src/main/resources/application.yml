@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ai-api
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+ai-service:
+  base-url: ${AI_SERVICE_URL:http://localhost:8000}

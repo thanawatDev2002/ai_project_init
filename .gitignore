@@ -1,0 +1,38 @@
+# OS / editor
+.DS_Store
+.idea/
+*.swp
+.vscode/*
+!.vscode/extensions.json
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+apps/web/dist/
+
+# Java / Maven
+apps/api/target/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ML artifacts and data
+ml/data/raw/*
+ml/data/processed/*
+!ml/data/raw/.gitkeep
+!ml/data/processed/.gitkeep
+ml/artifacts/*
+!ml/artifacts/.gitkeep
+services/ai/models/*
+!services/ai/models/.gitkeep
+*.joblib
+*.pt
+*.onnx
